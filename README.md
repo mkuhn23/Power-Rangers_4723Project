@@ -16,7 +16,7 @@ Open http://localhost:8501/ in your browser.
 
 ### Data and Database Setup
 
-The repository includes `my_database.db`, a populated SQLite database containing monthly electricity generation data from U.S. Energy Information Administration (https://www.eia.gov/electricity/data/state/). Docker Compose mounts the database into the Streamlit container at start. No credentials needed. 
+The repository includes `my_database.db`, a populated SQLite database containing monthly electricity generation data from U.S. Energy Information Administration (https://www.eia.gov/electricity/data/state/), so no separate download or seed step required. Docker Compose mounts the database into the Streamlit container at start. No credentials needed. 
 
 ### Stop the Dashboard
 
